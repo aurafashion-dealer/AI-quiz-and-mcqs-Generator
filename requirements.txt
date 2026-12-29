@@ -1,0 +1,8 @@
+streamlit>=1.40
+requests
+scikit-learn
+pymupdf
+python-docx
+pandas
+datasets
+pytest
